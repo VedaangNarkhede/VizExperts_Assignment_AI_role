@@ -1,0 +1,463 @@
+{
+  "photo": "BG_00_TestImage3.png",
+  "preview_size": [
+    1280,
+    960
+  ],
+  "alignment_score": 0.757,
+  "alignment_offset_preview_px": [
+    0,
+    3
+  ],
+  "parts": [
+    {
+      "NodeId": 0,
+      "Name": "side_cover",
+      "StencilValue": 1,
+      "cad_visible_pixels": 4333,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "box",
+      "StencilValue": 2,
+      "cad_visible_pixels": 2672169,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.757,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "slanted_plate",
+      "StencilValue": 3,
+      "cad_visible_pixels": 358,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "small_washer_2",
+      "StencilValue": 4,
+      "cad_visible_pixels": 700,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "small_washer_1",
+      "StencilValue": 5,
+      "cad_visible_pixels": 531,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "large_washer_5",
+      "StencilValue": 6,
+      "cad_visible_pixels": 14443,
+      "status": "review",
+      "reason": "partial or ambiguous contour evidence",
+      "contour_score": 0.386,
+      "bore_support": null,
+      "offset_preview_px": [
+        -3,
+        7
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "large_washer_4",
+      "StencilValue": 7,
+      "cad_visible_pixels": 25535,
+      "status": "review",
+      "reason": "partial or ambiguous contour evidence",
+      "contour_score": 0.375,
+      "bore_support": null,
+      "offset_preview_px": [
+        -5,
+        4
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "large_washer_3",
+      "StencilValue": 8,
+      "cad_visible_pixels": 12775,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.44,
+      "bore_support": null,
+      "offset_preview_px": [
+        5,
+        4
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "large_washer_2",
+      "StencilValue": 9,
+      "cad_visible_pixels": 17200,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.503,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        4
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "large_washer_1",
+      "StencilValue": 10,
+      "cad_visible_pixels": 23418,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.521,
+      "bore_support": null,
+      "offset_preview_px": [
+        2,
+        2
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M10_nuts_5",
+      "StencilValue": 11,
+      "cad_visible_pixels": 291,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M10_nuts_4",
+      "StencilValue": 12,
+      "cad_visible_pixels": 211,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M10_nuts_3",
+      "StencilValue": 13,
+      "cad_visible_pixels": 199,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M10_nuts_2",
+      "StencilValue": 14,
+      "cad_visible_pixels": 72,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M10_nuts_1",
+      "StencilValue": 15,
+      "cad_visible_pixels": 105,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M8_nuts_3",
+      "StencilValue": 16,
+      "cad_visible_pixels": 6916,
+      "status": "review",
+      "reason": "partial or ambiguous contour evidence",
+      "contour_score": 0.339,
+      "bore_support": null,
+      "offset_preview_px": [
+        1,
+        -2
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M8_nuts_6",
+      "StencilValue": 17,
+      "cad_visible_pixels": 267,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M8_nuts_5",
+      "StencilValue": 18,
+      "cad_visible_pixels": 114,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M8_nuts_4",
+      "StencilValue": 19,
+      "cad_visible_pixels": 84,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M8_nuts_1",
+      "StencilValue": 20,
+      "cad_visible_pixels": 394,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "M8_nuts_2",
+      "StencilValue": 21,
+      "cad_visible_pixels": 109,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "StencilValue": 22,
+      "cad_visible_pixels": 20258,
+      "status": "review",
+      "reason": "partial or ambiguous contour evidence",
+      "contour_score": 0.421,
+      "bore_support": 0.5625,
+      "offset_preview_px": [
+        -1,
+        6
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "StencilValue": 23,
+      "cad_visible_pixels": 24811,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.473,
+      "bore_support": 0.4375,
+      "offset_preview_px": [
+        -1,
+        2
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "StencilValue": 24,
+      "cad_visible_pixels": 30763,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.455,
+      "bore_support": 0.5625,
+      "offset_preview_px": [
+        2,
+        4
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "StencilValue": 25,
+      "cad_visible_pixels": 31493,
+      "status": "review",
+      "reason": "partial or ambiguous contour evidence",
+      "contour_score": 0.312,
+      "bore_support": 0.625,
+      "offset_preview_px": [
+        -4,
+        -1
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "StencilValue": 26,
+      "cad_visible_pixels": 20102,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.468,
+      "bore_support": 0.46875,
+      "offset_preview_px": [
+        -2,
+        5
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "StencilValue": 27,
+      "cad_visible_pixels": 3107,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.741,
+      "bore_support": 0.6875,
+      "offset_preview_px": [
+        0,
+        5
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "StencilValue": 28,
+      "cad_visible_pixels": 18,
+      "status": "review",
+      "reason": "insufficient visible geometry",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "StencilValue": 29,
+      "cad_visible_pixels": 0,
+      "status": "not_visible_in_cad",
+      "reason": "zero stencil pixels",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "StencilValue": 30,
+      "cad_visible_pixels": 0,
+      "status": "not_visible_in_cad",
+      "reason": "zero stencil pixels",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "StencilValue": 31,
+      "cad_visible_pixels": 0,
+      "status": "not_visible_in_cad",
+      "reason": "zero stencil pixels",
+      "contour_score": null,
+      "bore_support": null,
+      "offset_preview_px": [
+        0,
+        3
+      ]
+    },
+    {
+      "NodeId": 0,
+      "Name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "StencilValue": 32,
+      "cad_visible_pixels": 5565,
+      "status": "present",
+      "reason": "supported contour near projected site",
+      "contour_score": 0.588,
+      "bore_support": 0.8125,
+      "offset_preview_px": [
+        -2,
+        0
+      ]
+    }
+  ],
+  "elapsed_seconds_including_overlay": 0.623
+}
